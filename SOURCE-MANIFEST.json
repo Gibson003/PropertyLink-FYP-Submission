@@ -1,0 +1,662 @@
+[
+  {
+    "file": ".dockerignore",
+    "sha256": "7bc2d2be3cc460487827cea4f219e26f4c0a9db654352482ea32cc85be3db27a"
+  },
+  {
+    "file": ".env.example",
+    "sha256": "59cfda53a257d2ee98ce405635d99d02a55d52fe5a93aa6fa0e0ff82c91ddb9a"
+  },
+  {
+    "file": ".gitignore",
+    "sha256": "e33b9c5b439f32e6b74a2897bb6ad051fa3e32d9f0c216f5d63022f7187bb8f5"
+  },
+  {
+    "file": "README.md",
+    "sha256": "951bccd8e3de711f65efb59e08976c53088fc0e0b9c71c37237161fbec495337"
+  },
+  {
+    "file": "about.php",
+    "sha256": "3a3d83e016ff4e1db4f1282f7140eab8450bf613b13ca28c59b584e0d4d74168"
+  },
+  {
+    "file": "admin/agreement-documents.php",
+    "sha256": "a3a95cb1b0e22e66bc7ac3cf4c0814e536871b9d3f6d61e80b746a87b75e3fc8"
+  },
+  {
+    "file": "admin/agreements-handovers.php",
+    "sha256": "309cb6972737c49a241106ef8e6afa849c2aa2b7e138c86495a1afacd65f23dd"
+  },
+  {
+    "file": "admin/communications.php",
+    "sha256": "e52b252f31933df24d250ab86cb4d9b78fdb4bc275a0062a751c4f8e17dbac5e"
+  },
+  {
+    "file": "admin/customer-potential.php",
+    "sha256": "a66515674982373f5bf61e00d75aa78efffc1cf53b3b4ef34c852518b175f993"
+  },
+  {
+    "file": "admin/customers.php",
+    "sha256": "934307ffee2a0e1319e47b8ed21bae4d029c2f48cec543cdcd5b4112250f9131"
+  },
+  {
+    "file": "admin/decision-support.php",
+    "sha256": "430b25664d33a84793bde42ea3bcc31c69c95ef5fd5f9eb8d4af5807e25d9872"
+  },
+  {
+    "file": "admin/expenses.php",
+    "sha256": "875bd1d45c212fe92b76ab81de1418516db31a28ca39a141b8f8a0152a4efe9e"
+  },
+  {
+    "file": "admin/financial-reports.php",
+    "sha256": "a190e8ce4ca973a93f847d5518d669ccc29bc36ea15919fe3ccefce5653f8aed"
+  },
+  {
+    "file": "admin/followups.php",
+    "sha256": "919f52212734eabbd009ad6768b1583756202546484fe3ebad7f38a75551367e"
+  },
+  {
+    "file": "admin/index.php",
+    "sha256": "f5d0ad5deb9cc56352ff5610d37a8b892c38a9914d9a3bafccbfa875683dabb2"
+  },
+  {
+    "file": "admin/login.php",
+    "sha256": "68fd2da67f5c1c1be89564d2773d73a3deaa8e82c65495a706c1b9deb2da88ee"
+  },
+  {
+    "file": "admin/logout.php",
+    "sha256": "a763c59bbd0f15fdb7a9db6384bc0f2e5bd1f7a01b814e1481a75f020f61ea97"
+  },
+  {
+    "file": "admin/payments.php",
+    "sha256": "8427bb8327487f97fc31e7aeb3f53e3bc052f6a14ad2edc41df6dfa719abaadb"
+  },
+  {
+    "file": "admin/properties.php",
+    "sha256": "bc2ff7e9c066be3c0fddf65462fc734dd57ab7131a4a8bfb03c4c42e2abb4b13"
+  },
+  {
+    "file": "admin/sale-fees.php",
+    "sha256": "87e416756725b5b4c0a92a79307537419b2e80e14d68f4926e5b33b87fe7d8c4"
+  },
+  {
+    "file": "admin/settings.php",
+    "sha256": "b364b367cf4e7e7685d3b9dc5d9ec449fb51a6fe2c844c9fc65144a49ab3548e"
+  },
+  {
+    "file": "admin/transactions.php",
+    "sha256": "7cd27cf042d399e00ec1455f762ab18d22a33a356cf999e95dbbdbad158405bc"
+  },
+  {
+    "file": "admin/viewings.php",
+    "sha256": "ea40d023a86db9fbd3f9e23b73d627947e25b2971777e950718b823316cb8754"
+  },
+  {
+    "file": "assets/branding/favicon.svg",
+    "sha256": "d19dd4fd87661d1fe72a6ce947d1a4a9287ec08cacd9d0c9f85b4c222d3226d0"
+  },
+  {
+    "file": "assets/css/admin.css",
+    "sha256": "4fc4c1c223e03901508f8476ca9d464e96d48e3ed4d3dfc35a345ff38780cd03"
+  },
+  {
+    "file": "assets/css/business.css",
+    "sha256": "c304f09d070943ee93e976ce3d4dca872e9fd0004617cc3d1874b495576259e8"
+  },
+  {
+    "file": "assets/css/style.css",
+    "sha256": "eeb1bff73c1b00d18c307ac96abdb5e5076f92b9b1c670784a6046d18f76dafe"
+  },
+  {
+    "file": "assets/css/theme.css",
+    "sha256": "9b062791b6280aae7ab18737b319d73cd6c6ddd370d232eb4d9a7bb67d8efa44"
+  },
+  {
+    "file": "assets/js/admin.js",
+    "sha256": "f6ab3a5016d05c76c7eedf59c0d35a39a5e4bbb55be709f666998aa891aae244"
+  },
+  {
+    "file": "assets/js/business-admin.js",
+    "sha256": "a5aabdc1786ca518b3428d7a3df2264248d9ab8aa119c488e02b4d9a4bbc0951"
+  },
+  {
+    "file": "assets/js/main.js",
+    "sha256": "f5622d94e3f17278060afda82fa3b56518a2fda2c852013015a379c15f60f68d"
+  },
+  {
+    "file": "assets/js/money-input.js",
+    "sha256": "bbe0d43879387aab74fb71d04310bb557bc7b533cc6a96ed4a48065ff853bb87"
+  },
+  {
+    "file": "assets/js/password-visibility.js",
+    "sha256": "c4f59046de5bc2ec76e8169c06e7f13f8e700de3223d085a8ffdcef49e08f9ff"
+  },
+  {
+    "file": "assets/js/professional-fee.js",
+    "sha256": "676ed522a9f3777ebe0a210b0a671d031bab891e38b5ed85b1d69607a2f3cb47"
+  },
+  {
+    "file": "assets/js/property-fields.js",
+    "sha256": "f8e82de21dc7fda4e402a4eac41ff837cf83699c480830c3971969a84f725d71"
+  },
+  {
+    "file": "assets/js/rental-calculator-ui.js",
+    "sha256": "ba927ad92ccb064532b48c6e8ecc0fe5efcd5e63bd45699afd67d069193044cc"
+  },
+  {
+    "file": "assets/js/rental-calculator.js",
+    "sha256": "85d0455e19acea7b9a2a42ceb5b63a5871eba4ef5ff5b2499e0c739a8f3b3917"
+  },
+  {
+    "file": "bin/backup-agreements.php",
+    "sha256": "ba1b8990a5813530f67c0c027f0fde982bb453cc8e39d98d5cc4ef7e5daf75e8"
+  },
+  {
+    "file": "bin/backup-crypt.php",
+    "sha256": "6e02316995570fef9f1eb0b880de3020d80eaa9a5d2a5e4367ac318d0eb7ebcf"
+  },
+  {
+    "file": "bin/backup-images.php",
+    "sha256": "ba2b8b6ebea6080a96cf3dc345726ab1e4572328e74c9b17f9fae7eae5eaf607"
+  },
+  {
+    "file": "bin/backup.php",
+    "sha256": "e62ed7f375dc0c51142305ff8425fb36688e87496e33cf7de699fbf0601bc17e"
+  },
+  {
+    "file": "bin/demo-media.php",
+    "sha256": "d6efb3d98715d26fc354ab073969df0e8226c245dbfa19cdd29900078e814d69"
+  },
+  {
+    "file": "bin/demo-seed.php",
+    "sha256": "e3849e0c55f847808fac1321b3b3aa8b18facca6443f6497a6003bc8930874a3"
+  },
+  {
+    "file": "bin/demo-setup.php",
+    "sha256": "78ca5f02f08b01d34eeb9f5b5f4f93798bca7be3ceb496f978a0c4c527738c4c"
+  },
+  {
+    "file": "bin/demo-storage.php",
+    "sha256": "794739384d42e6ae2297cc9a0854d03678bc3a2d0b0edcb39989047aabfec410"
+  },
+  {
+    "file": "bin/dev-router.php",
+    "sha256": "4b3253144bd5aae1f1188963e6410cb63492b4e3be4edc9065bc7fbbc8a7b0ab"
+  },
+  {
+    "file": "bin/monitor.php",
+    "sha256": "ce9f9b9bd0896fff3eec13dbbe2721e14a3af0db715d237051b37cb8106b3b62"
+  },
+  {
+    "file": "bin/readiness.php",
+    "sha256": "da64fc754bf39ab5e71a57bd77e5de36d202c6c4604a52421cd8ef9c9a7fb2b5"
+  },
+  {
+    "file": "bin/validate-operations.php",
+    "sha256": "f3aaaa4e4f91d4ad9df24a898d586030758eecf2b141167d8f7346077594a7bb"
+  },
+  {
+    "file": "config/config.php",
+    "sha256": "1e25b952f89dae0d313a53d69e3192194a13ed49e3310e74b4f0fb539a0055bd"
+  },
+  {
+    "file": "config/database.php",
+    "sha256": "91c155d2efc759c93977d35fc8b832ba5ea69212eeadef72460ac93414e3c797"
+  },
+  {
+    "file": "database/demo/000_base.sql",
+    "sha256": "879809925721310e865d8a420292357be9a0621c9b7051ccb45fb1bdcf205033"
+  },
+  {
+    "file": "database/demo/009_third_party_source_links.sql",
+    "sha256": "2a1f84152d4f82800c68a05f68a6664d35ed09dd42c82cccbda35cdf46a8f8cc"
+  },
+  {
+    "file": "database/demo/assets/factory.png",
+    "sha256": "d53560542deafcf1530dca81fe12d2cccf2b0032ef57c739e875adaa1f74f2d9"
+  },
+  {
+    "file": "database/demo/assets/house.png",
+    "sha256": "d514a51ed0388d18f4696c72b99b9324ccc8b51c631109b9911b7aa1f85adbd9"
+  },
+  {
+    "file": "database/demo/assets/shoplot.png",
+    "sha256": "bd6c3059d55568534d67a724d1473cc4fe801290a69049064cf3b27dd1d7fa9b"
+  },
+  {
+    "file": "database/demo/manifest.json",
+    "sha256": "18c1a6b26a3fb4bbe85bdf390ef10ea26057a7757aa90dd42224ed58be5e2a9e"
+  },
+  {
+    "file": "database/migrations/20261021_add_property_payment_amounts.sql",
+    "sha256": "9d639e313b6e701d147c877bfc6425d952b3407394a5463b19682a0e0f91f81f"
+  },
+  {
+    "file": "database/migrations/20261024_factory_specifications.sql",
+    "sha256": "bac5698cf104c0eb54e65c9a2d59c33877c1a40fd8d8765a92e7775ddde05b37"
+  },
+  {
+    "file": "database/migrations/20261026_d1_transactions.sql",
+    "sha256": "d6172cfd402b4d44981624c644bb81b2a6e2f3dbfc879842021520bcf4162bf7"
+  },
+  {
+    "file": "database/migrations/20261026_d2_manual_payments.sql",
+    "sha256": "5b0a41ddbf6e71e76f73b3082792dcac80ccf0185b38b5bcb4413f80b1de1e6c"
+  },
+  {
+    "file": "database/migrations/20261026_d3_expenses.sql",
+    "sha256": "3c057901025828df8efd8942916381bcf2c71d85fb9b36be0079b6a9e104f84c"
+  },
+  {
+    "file": "database/migrations/20261026_d4_agreements_handovers.sql",
+    "sha256": "6c7e7401eddbfc482289d5f117a48c9b807577663ee404b47f4e558e619552a7"
+  },
+  {
+    "file": "database/migrations/20261026_d5_customer_potential.sql",
+    "sha256": "c5e7bf75562b3352a4dd0d57387aa2e8fa125277202cc7d81f74bb49248ba9d6"
+  },
+  {
+    "file": "database/migrations/20261026_d6_communications.sql",
+    "sha256": "10aa6e889c039500a0f56ae047b050173704f480b182917df04203fb36b5d882"
+  },
+  {
+    "file": "database/migrations/20261027_d7_sale_fees_agreement_documents.sql",
+    "sha256": "51a398f81a538d44c30deb378c5edaa77767162a41fc523574da3220c7179c80"
+  },
+  {
+    "file": "database/migrations/20261027_d8_private_runtime_state.sql",
+    "sha256": "cf76c90457dab16e0443d56327629bb7fdfc68bec2f4b305061221168c8aeab8"
+  },
+  {
+    "file": "deploy/Dockerfile.free",
+    "sha256": "d19bb04d823d8e2a1590e0d8e8542fff0d7b5d52394eebd3fcac9d860822238d"
+  },
+  {
+    "file": "deploy/apache-free.conf",
+    "sha256": "2be784e884a51a6a87a8dff6b3fe04c73255e492f51e33576d1327b8910777ca"
+  },
+  {
+    "file": "deploy/demo-protected-origins.json",
+    "sha256": "b98ab0ba0a156bcc78b5746fa68d04e7698f09e34d14052787da815ee35ea304"
+  },
+  {
+    "file": "deploy/demo.env.example",
+    "sha256": "e72e62f17e5392f7f2a25840c0f35594aadb68bc50895d279274f836891fcfaa"
+  },
+  {
+    "file": "deploy/entrypoint-free.sh",
+    "sha256": "0e8743f25e899e57b307e2c2742a6f48b787b36bdd6c32ee897190ee8d454d32"
+  },
+  {
+    "file": "deploy/error-bootstrap.php",
+    "sha256": "2c84fb3829028d13b08bee03b9f2a0099a772610d835b07c11f702d32b6bc5b0"
+  },
+  {
+    "file": "deploy/operations-policy.example.json",
+    "sha256": "2d03c87e4056008377d8f6d2c9d7e350cf986269e11064dfd08a1fe55612c6c6"
+  },
+  {
+    "file": "deploy/owner-migration-manifest.json",
+    "sha256": "f36d1d45db45da3fed4c4b359bd903afb7c89e5007f4decc3b9c70381e33d5c8"
+  },
+  {
+    "file": "deploy/php-production.ini",
+    "sha256": "a561c56f52be220d41bca0fe517bb8b050120c19b26f4e468a03f7e994c7435f"
+  },
+  {
+    "file": "deploy/render-free.yaml",
+    "sha256": "a3ac0f14acef47321b79510e2f3920ea97307c7b3a7d777a6ed623247c2aeecb"
+  },
+  {
+    "file": "docs/PROPERTYLINK-ADMIN-LOGIN-REPAIR.md",
+    "sha256": "64a9bc34c17d77afed38c02f19622629d557a7d6132a5ed6bffa4d75f61d4a2d"
+  },
+  {
+    "file": "docs/PROPERTYLINK-BUSINESS-MODULE-REPAIR-RESULTS.md",
+    "sha256": "083e6a01677f35baf3d4501f7162e711688ff44229d1b78cde04098e025495ec"
+  },
+  {
+    "file": "docs/PROPERTYLINK-BUSINESS-MODULE-ROOT-CAUSE-REPORT.md",
+    "sha256": "3689769d7415c92aabf744e60b632ee218d95cf5b9897b88f35ca7044f5b4873"
+  },
+  {
+    "file": "docs/PROPERTYLINK-BUSINESS-READINESS-REPORT.md",
+    "sha256": "716eb45eb162354a04b4e8d8a85af2eb495e8b5ab6015118925976e85f91d86c"
+  },
+  {
+    "file": "docs/PROPERTYLINK-CSRF-LOGIN-ROOT-CAUSE-AND-FIX.md",
+    "sha256": "4f57a15e3b389cd27c144cb933f38399410fc61e3e1a9b92ecfa97ea86ec3bca"
+  },
+  {
+    "file": "docs/PROPERTYLINK-DASHBOARD-REPORT-ACCURACY.md",
+    "sha256": "26fb2616de268c3c90a1637017fdf81ea90bb1c738e8a17fb0acfad266f3d9a0"
+  },
+  {
+    "file": "docs/PROPERTYLINK-DATA-DELETION-MANIFEST.md",
+    "sha256": "9aeded3a9c8860d246ffa14bdbc32624d7297e06ebdfbf01dd05b66f3457ba35"
+  },
+  {
+    "file": "docs/PROPERTYLINK-DATABASE-INTEGRITY-REPORT.md",
+    "sha256": "d09fc1c6ea35346c6657aaa94ec395a0de81a133155ad73deb7a72f93aec3f22"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINAL-17-MODULE-CRUD-VERIFICATION.md",
+    "sha256": "303c04eabca960add262fec98c4011ac0f8e0ee5b1dc7a36eda146cb1e16a2db"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINAL-CRUD-ACCURACY-MATRIX.md",
+    "sha256": "8f89a78e385001e3bccdb625262f84194efe7104a4779092c738d6a3a5a7b245"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINAL-FYP-UAT.md",
+    "sha256": "9bdf3d1c0bb6c65bd4c69bbf7c19401903da637651e44a418e053026feb57041"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINAL-PRESENTATION-READINESS.md",
+    "sha256": "7562885c15725c0e06fb6c517346ed2a7b2b4f9f5339492d9417fbf95de4ab9a"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINAL-SECURITY-VERIFICATION.md",
+    "sha256": "4d6974d991bf504630527ff3a46baab2afc4a5b44521739070f5a1c045f15b63"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FINANCIAL-ACCURACY-TESTS.md",
+    "sha256": "191f98862b0c1b18d61c19682bd15c3ce51be89903e9667b2c69bb366d028d88"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-CLOUD-DEPLOYMENT-REPORT.md",
+    "sha256": "42fabd4e28cf89eba32758022eaf399670eceea3432f4bc81262e5bee5f6a5ad"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-DEMO-DATABASE.md",
+    "sha256": "1c51c5120002d72fd6e145d4060d468a08f6416e54af77ffa62b988cabca9396"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-DEMO-READINESS-UPDATE.md",
+    "sha256": "2adf3b21ea4597218123de75ecf51be10c9ef89469dd922d0b4c991c2f92e148"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-DEMO-SEED-DATA.md",
+    "sha256": "3d9ade11f98819016923d7288c3ec0e23151968ef26187e6721004cf50f55260"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-DEMO-SETUP.md",
+    "sha256": "2be960c0124bdbb8e5f339a90ea63e66f9686f1dc38e2bda5ad83b05668aad0b"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-DEMONSTRATION-SCRIPT.md",
+    "sha256": "092bea2d674e100e22ee6afeb7c1ac9c3003a2ea441af85e117a4f0a6892bdb1"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-FINAL-CRUD-MATRIX.md",
+    "sha256": "0ef9acf9818dd4f2124ed6264387a180ac3efc2e2cb8b02fca52dae6dcb31ca6"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-FINAL-DEPLOYMENT-REPORT.md",
+    "sha256": "65a63a175193d9e5672914ae7f18266428dea41a17e5066916ca6b7658fb1fa5"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-FINAL-DOUBLE-CHECK.md",
+    "sha256": "c783faa90c6f84bd0efaa19c2811379062c26d40193a98089b272182599d2d10"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-FREE-HOSTING-GUIDE.md",
+    "sha256": "907c98ca1b09d60c4a7a00f271f228e14b0544237f65f267ddbacc9d25a70ff0"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-OWNER-ACCESS-GUIDE.md",
+    "sha256": "e749225a0742e7d211730af9584355d0c274f1986a9a0fe541ad63e053c3e06f"
+  },
+  {
+    "file": "docs/PROPERTYLINK-FYP-SECURITY-VERIFICATION.md",
+    "sha256": "b3654badfe8b448acf73867b20c1b256e39af26628cba69ed6f24b5c344341c0"
+  },
+  {
+    "file": "docs/PROPERTYLINK-LOCAL-ENVIRONMENT-VERIFICATION.md",
+    "sha256": "288558b7ca6f0f1e0c35844af479fe3ac175300a191863daee50b954088889b8"
+  },
+  {
+    "file": "docs/PROPERTYLINK-LOCAL-FOLDER-INVENTORY.md",
+    "sha256": "8342b9f43703e720699d97d3022086cdad7ae548d503f28f5b99177528c3159e"
+  },
+  {
+    "file": "docs/PROPERTYLINK-OFFICIAL-BRANDING-AND-ADDRESS.md",
+    "sha256": "1a1734f88f354cef620bc7e64df2ae523602e2f025042a80d26872a5f08f0546"
+  },
+  {
+    "file": "docs/PROPERTYLINK-OPTION-B-BUSINESS-CONVERSION-PLAN.md",
+    "sha256": "4ab0ea9eee57d0de1ebaa5e3b017ed10e28a66d238fb5e8bb75d92037ef56e11"
+  },
+  {
+    "file": "docs/PROPERTYLINK-PRESENTATION-READINESS.md",
+    "sha256": "6c7e798bfeb4e924ca3744035eb42eed2b1515224f2d0da3c0ae5df44622f0c3"
+  },
+  {
+    "file": "docs/PROPERTYLINK-SAFE-CLEANUP-MANIFEST.md",
+    "sha256": "e3d82b746139582ce51e17f127bb1ba1309e83a84e854a3efa31dc2e6aa8a699"
+  },
+  {
+    "file": "enquiry.php",
+    "sha256": "cc83ba4b47db659e4f312caf23ca37ca9471c67407a05f4a1424e60bbeb407ce"
+  },
+  {
+    "file": "health.php",
+    "sha256": "4b27813ebc429e71823fc8633ddedf5d217a0df81a146f66ac1ae56bec693b1e"
+  },
+  {
+    "file": "includes/account_settings.php",
+    "sha256": "35e71e6537ac4571a18c9e477b5463fd1468e3e00000904204174d5835a92ffa"
+  },
+  {
+    "file": "includes/admin_footer.php",
+    "sha256": "1e4e1b40c7020af65dd58bbc99c4ee4e2f984dfd2c7d88dff32a3e9bce5dc51b"
+  },
+  {
+    "file": "includes/admin_header.php",
+    "sha256": "617c78bcc516f697bf209f2ab4c38c09899102134c2858145500cd5b3788d00d"
+  },
+  {
+    "file": "includes/admin_sidebar.php",
+    "sha256": "5e2d5fb172b5e01bcaa27a44e77a63e1124dbc7f031c801fd4c5bbc5008af30f"
+  },
+  {
+    "file": "includes/agreement_documents.php",
+    "sha256": "f4d6e3a4f97956f3d59b7b5fabb8d387b81ca873099d738147326a55e9dd5de3"
+  },
+  {
+    "file": "includes/auth.php",
+    "sha256": "fd06d2f083cf59464336734f125d122e65940db98859a6e6f8c7ce7b3608c5c3"
+  },
+  {
+    "file": "includes/branding.php",
+    "sha256": "3c8b37be7f2db6c5151a1ebc26290ee406c294f539262bd3892cb76710964e14"
+  },
+  {
+    "file": "includes/business_admin.php",
+    "sha256": "0e2c3d187c713b508b3fe9c11fa65db6a73d4ef64f99ceb3d6bcd6a5453e611f"
+  },
+  {
+    "file": "includes/business_cases.php",
+    "sha256": "478b77a33a0a8070563bc57999ed69e1c966ace8369a7e2b11a10d4ffe9e88bd"
+  },
+  {
+    "file": "includes/business_core.php",
+    "sha256": "d441da7448cf40bf5ffe1de4cae3da069d828c13d573663bc987e36adc7af402"
+  },
+  {
+    "file": "includes/business_customer_widgets.php",
+    "sha256": "22b41ecd92f2ba727e64a8e20d80de8bd95b909546e9078fa877693245f0c5cf"
+  },
+  {
+    "file": "includes/business_customers.php",
+    "sha256": "5dc9f700adee8c6d78be567b45962a64b352a828ade0d9b9e5bd44e4a9498db8"
+  },
+  {
+    "file": "includes/business_dashboard.php",
+    "sha256": "5b05abf306a39812a35d34b879e68a071228015283a932d867516c5e63291ce9"
+  },
+  {
+    "file": "includes/business_decisions.php",
+    "sha256": "da6766264383fd4e873e9e4fc99d3eefb6e0c2fba410123ae9f372eef3a6252d"
+  },
+  {
+    "file": "includes/business_expenses.php",
+    "sha256": "906d921d6f6c448d638c0d84294d0a40d5d84619a4a2c89553821f6052467edd"
+  },
+  {
+    "file": "includes/business_finance.php",
+    "sha256": "a0f4796f0b9fe9575045bdbc177c070ec23a9664132033ed3a5269466f0cf451"
+  },
+  {
+    "file": "includes/business_money.php",
+    "sha256": "2cf2cd6d5f879632ff6fd730562ea45b5663ceff8f0b136ee29bc47acc78a539"
+  },
+  {
+    "file": "includes/business_owner_fees.php",
+    "sha256": "95a46e761eacb282d899e048983eb732b26955f5ab64acc562f690b03257a45f"
+  },
+  {
+    "file": "includes/business_payments.php",
+    "sha256": "c9e1e0b21d05ada117b36d2574542600c5650c11c588338c1ccc55161f1bd04c"
+  },
+  {
+    "file": "includes/business_sale.php",
+    "sha256": "c15f6fe3f7e4f7c9bb925e99735ff00c3c1eead2d1a995b4869adc8dab53ca82"
+  },
+  {
+    "file": "includes/business_transactions.php",
+    "sha256": "2791ad494c96508dd9ccd7bf28ef1e5e3574b5cf446d4385311643da1296880d"
+  },
+  {
+    "file": "includes/customer_contact.php",
+    "sha256": "a1f0ee5c522ab640fb055de31cc65b215babacf70edda88bc6bebbec73b3b4d9"
+  },
+  {
+    "file": "includes/demo_environment.php",
+    "sha256": "e0698c2c1b0ed969b770113d932ad2afc8cd01fd20334c745c4ddad292d0f80a"
+  },
+  {
+    "file": "includes/enquiry_service.php",
+    "sha256": "203ad01f1fd7b7c85030f6878408a923bb290f7fbe461a34ed22959afbab4bed"
+  },
+  {
+    "file": "includes/error_handling.php",
+    "sha256": "1f514d48bd4d0914bbd3bd79f6e62b45b46f218ad617b90d275a9afc5e2598a0"
+  },
+  {
+    "file": "includes/factory_fields.php",
+    "sha256": "b53d2bdf0be63efad80ef83eec7a6358a7ddd465dbb9946762375863e8ebeda7"
+  },
+  {
+    "file": "includes/footer.php",
+    "sha256": "4d4fdd72e00f9607369b7e880c07f61444d6f2a91d497aba4d8bb34172183109"
+  },
+  {
+    "file": "includes/header.php",
+    "sha256": "6daef2eb1d8589ae49896614e14fd5afd2a0541a504b8241542f05c07f0c7bd7"
+  },
+  {
+    "file": "includes/image_archive.php",
+    "sha256": "de1f9d5c2ca66d1ba57719b16b3724f86165a88200c4740319e35d8ad9f9581e"
+  },
+  {
+    "file": "includes/login_rate_limit.php",
+    "sha256": "b9a4d1fc2d5369a62e52456563a69c6e7048fee9e71caf06185ca193462b1036"
+  },
+  {
+    "file": "includes/money.php",
+    "sha256": "349f8a43a72225ec6cb819b85f5c53b913702786fac23cfff13ee26c24343ac8"
+  },
+  {
+    "file": "includes/operations.php",
+    "sha256": "3c52c59f76d5ab6ceccd1430f7585b1c12e60c7fc1b60983753d64a8ff09adc4"
+  },
+  {
+    "file": "includes/property_fees.php",
+    "sha256": "700af4b10d037b3ada69f19a10a974b58bb585723b72c3fce64f5993a61fc03e"
+  },
+  {
+    "file": "includes/property_image_deletion.php",
+    "sha256": "f7e701ef8f9fab72be7e4891554609dcecbf8f56fe1b1a108e06d2958ad2b9b0"
+  },
+  {
+    "file": "includes/property_payment_information.php",
+    "sha256": "f47b22548127616a7a9e091039f79071e422ddab179eee1345999eaf84a35090"
+  },
+  {
+    "file": "includes/rental_calculator.php",
+    "sha256": "381c08da5f0d709522ee90cc7d17a0944f92ea44e95ee7254d7cf6924daec0ee"
+  },
+  {
+    "file": "includes/runtime_security.php",
+    "sha256": "f3ee6718735c28606e33308b77f23e6c44b230aa77c5413ac1b0e09c4f2f32d8"
+  },
+  {
+    "file": "includes/runtime_state.php",
+    "sha256": "6318442088f5515cec28054b7f7f0a882b298d05466fe00559c8eb8cf4df6884"
+  },
+  {
+    "file": "includes/storage.php",
+    "sha256": "94192f5178eed845ddca2305241ab5c083ce5776b36465a773d863471dca06fd"
+  },
+  {
+    "file": "includes/viewing_property.php",
+    "sha256": "a2ba9d7a7f8e810ed5fee0cf217739cde03de9cf90366d5bf15c5cd2d26b3f3a"
+  },
+  {
+    "file": "index.php",
+    "sha256": "f0e31a13753c24df89cac3bfce4227a48a1dc65751df5b3f6f028d208c4113d4"
+  },
+  {
+    "file": "package-lock.json",
+    "sha256": "f2a66d601ad1a4f451e9b187397bad5df9c25e4de59d7222ba075ef07ad90dab"
+  },
+  {
+    "file": "package.json",
+    "sha256": "72a953441ebfcbcec1793ae6dc3cca54900620d4819e0335de6577b0b358e2d0"
+  },
+  {
+    "file": "properties.php",
+    "sha256": "7900d22a7f147adf0ea8a359744f24085f64e70ca846653ee56b6a79d0748566"
+  },
+  {
+    "file": "property-details.php",
+    "sha256": "75623910bb6733204cb0ee3c9ab964ef229fe7c9df91161616560863f9bf6cc4"
+  },
+  {
+    "file": "server.ts",
+    "sha256": "cfa91c3ba9885dd4348cb2905132ad4e177e844cdd54a1508cf105146d919ac3"
+  },
+  {
+    "file": "tests/final-dashboard-oracle.sql",
+    "sha256": "d560d8b84b49a36f0e191787b7dafcfae2866152d0bb61c98a735e2a0b451e15"
+  },
+  {
+    "file": "tests/final-database-integrity.php",
+    "sha256": "94da6bd8008363059a5616aee978b2a501d05982168437eb829d8e0894e4ec1b"
+  },
+  {
+    "file": "tests/final-fyp-accuracy.test.php",
+    "sha256": "23509d0584c50291c1fd3d3d7112f3dfe6260bc04a2cffdbcc8bbbf145b52b9b"
+  },
+  {
+    "file": "tests/final-fyp-forms.test.cjs",
+    "sha256": "10c81b9ec96b101f32c831fc167a6d7135fba34335600a19271101133c726884"
+  },
+  {
+    "file": "tests/fixtures/final-fyp-financial-oracle.json",
+    "sha256": "ebfab5d530f2c283836f83230066095d7d97ab4e41679393798952adfbe9d0cc"
+  },
+  {
+    "file": "tests/full-browser-uat.cjs",
+    "sha256": "83b74be28336cc7211be0e6d399e3abefc0516f24dc648c5190baec4a18f5059"
+  },
+  {
+    "file": "tests/public-contact.test.php",
+    "sha256": "7769629ee1a81815065beb0256b886fcaf6ebe43fe8d574563585f03381a4d12"
+  },
+  {
+    "file": "tsconfig.json",
+    "sha256": "e93e15c3794e43a117964ea191ae985cbedea70c41d3d82b2e20aa8d07374fe4"
+  }
+]
